@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoxLivre</string>
+    <string name="nav_studio">Studio AAC</string>
+    <string name="nav_voices">Voix Duo</string>
+    <string name="nav_library">Bibliothèque</string>
+    <string name="unlimited_badge">Illimité • 0 Quota</string>
+    <string name="pure_voice_badge">Voix pures • Sans bruits</string>
+</resources>

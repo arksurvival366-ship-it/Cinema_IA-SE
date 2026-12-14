@@ -1,0 +1,6 @@
+{
+  "name": "VoxLivre",
+  "description": "Studio de transformation audio .aac en livres audio immersifs .mp3 avec voix dynamiques femme et homme sans bruits ni effets, export illimite et liens de telechargement externe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
